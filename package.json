@@ -1,0 +1,53 @@
+{
+  "name": "sistempos-multicaja",
+  "version": "1.0.0",
+  "description": "Sistema POS Multicaja - Node.js + React + PostgreSQL",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon --exec node server/index.js",
+    "client:dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "db:migrate": "node server/db/migrations.js",
+    "db:seed": "node server/db/seed.js",
+    "test": "jest",
+    "lint": "eslint server client/src"
+  },
+  "keywords": [
+    "POS",
+    "punto-de-venta",
+    "multicaja",
+    "abarrotes",
+    "Node.js",
+    "React"
+  ],
+  "author": "helpcomputer10-png",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.0",
+    "pg-promise": "^11.5.0",
+    "socket.io": "^4.7.0",
+    "socket.io-client": "^4.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.1.0",
+    "express-validator": "^7.0.0",
+    "axios": "^1.6.0",
+    "uuid": "^9.0.1",
+    "date-fns": "^2.30.0",
+    "winston": "^3.11.0",
+    "multer": "^1.4.5-lts.1",
+    "qrcode": "^1.5.3",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.1",
+    "jest": "^29.7.0",
+    "eslint": "^8.51.0"
+  }
+}
